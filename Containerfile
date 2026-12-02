@@ -48,8 +48,8 @@ ENV VIM_VERSION="9.2.1352-r0"
 ENV ZLIB_VERSION="1.4-r0"
 # renovate: datasource=repology depName=alpine_3_24/zsh versioning=loose
 ENV ZSH_VERSION="5.9-r7"
-# renovate: datasource=repology depName=edge/yq-go versioning=loose
-ENV YQ_GO_VERSION="4.54.1-r1"
+# renovate: datasource=github-releases depName=mikefarah/yq
+ENV YQ_VERSION="v4.54.3"
 
 RUN set -ex \
     && apk update \
@@ -79,9 +79,13 @@ RUN set -ex \
         wget${WGET_VERSION:+=$WGET_VERSION} \
         zsh${ZSH_VERSION:+=$ZSH_VERSION} \
         zlib${ZLIB_VERSION:+=$ZLIB_VERSION} \
-        # yq-go${YQ_GO_VERSION:+=$YQ_GO_VERSION} \
-    && apk add --no-cache yq-go${YQ_GO_VERSION:+=$YQ_GO_VERSION} --repository=https://dl-cdn.alpinelinux.org/alpine/edge/community \
     && rm -rf /var/cache/apk/*  # Clean up cache to reduce layer size
+
+# Install yq (Go) from GitHub releases for the latest version
+ARG TARGETARCH=amd64
+RUN wget -qO /usr/local/bin/yq "https://github.com/mikefarah/yq/releases/download/${YQ_VERSION}/yq_linux_${TARGETARCH}" && \
+    chmod +x /usr/local/bin/yq && \
+    yq --version
 
 # Install oh-my-zsh and plugins/themes
 RUN wget https://github.com/robbyrussell/oh-my-zsh/raw/master/tools/install.sh -O - | zsh || true \
