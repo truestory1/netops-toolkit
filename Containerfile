@@ -48,7 +48,7 @@ ENV VIM_VERSION="9.2.1352-r1"
 ENV ZLIB_VERSION="1.4-r0"
 # renovate: datasource=repology depName=alpine_3_25/zsh versioning=loose
 ENV ZSH_VERSION="5.9.2-r0"
-# renovate: datasource=repology depName=edge/yq-go versioning=loose
+# renovate: datasource=repology depName=alpine_3_25/yq-go versioning=loose
 ENV YQ_GO_VERSION="4.54.1-r1"
 
 RUN set -ex \
