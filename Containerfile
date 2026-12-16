@@ -11,7 +11,7 @@ ENV BIND_TOOLS_VERSION="9.20.30-r1"
 # renovate: datasource=repology depName=alpine_3_25/conntrack-tools versioning=loose
 ENV CONNTRACK_TOOLS_VERSION="1.4.9-r0"
 # renovate: datasource=repology depName=alpine_3_25/curl versioning=loose
-ENV CURL_VERSION="8.23.0-r0"
+ENV CURL_VERSION="8.24.0-r0"
 # renovate: datasource=repology depName=alpine_3_25/fping versioning=loose
 ENV FPING_VERSION="5.5-r1"
 # renovate: datasource=repology depName=alpine_3_25/git versioning=loose
