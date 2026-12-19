@@ -43,7 +43,7 @@ ENV OPENSSL_VERSION="3.5.10-r0"
 # renovate: datasource=repology depName=alpine_3_25/tcpdump versioning=loose
 ENV TCPDUMP_VERSION="4.99.7-r0"
 # renovate: datasource=repology depName=alpine_3_25/vim versioning=loose
-ENV VIM_VERSION="9.2.1352-r1"
+ENV VIM_VERSION="9.2.1547-r0"
 # renovate: datasource=repology depName=alpine_3_25/zlib versioning=loose
 ENV ZLIB_VERSION="1.4-r0"
 # renovate: datasource=repology depName=alpine_3_25/zsh versioning=loose
