@@ -19,7 +19,7 @@ ENV GIT_VERSION="2.56.1-r0"
 # renovate: datasource=repology depName=alpine_3_25/htop versioning=loose
 ENV HTOP_VERSION="3.5.3-r0"
 # renovate: datasource=repology depName=alpine_3_25/iperf3 versioning=loose
-ENV IPERF3_VERSION="3.22.1-r0"
+ENV IPERF3_VERSION="3.22.2-r0"
 # renovate: datasource=repology depName=alpine_3_25/iproute2 versioning=loose
 ENV IPROUTE2_VERSION="7.3.0-r0"
 # renovate: datasource=repology depName=alpine_3_25/ipset versioning=loose
