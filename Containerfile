@@ -19,7 +19,7 @@ ENV GIT_VERSION="2.56.1-r0"
 # renovate: datasource=repology depName=alpine_3_25/htop versioning=loose
 ENV HTOP_VERSION="3.5.3-r0"
 # renovate: datasource=repology depName=alpine_3_25/iperf3 versioning=loose
-ENV IPERF3_VERSION="3.22.1-r0"
+ENV IPERF3_VERSION="3.22.2-r0"
 # renovate: datasource=repology depName=alpine_3_25/iproute2 versioning=loose
 ENV IPROUTE2_VERSION="7.3.0-r0"
 # renovate: datasource=repology depName=alpine_3_25/ipset versioning=loose
@@ -43,7 +43,7 @@ ENV OPENSSL_VERSION="3.5.10-r0"
 # renovate: datasource=repology depName=alpine_3_25/tcpdump versioning=loose
 ENV TCPDUMP_VERSION="4.99.7-r0"
 # renovate: datasource=repology depName=alpine_3_25/vim versioning=loose
-ENV VIM_VERSION="9.2.1352-r1"
+ENV VIM_VERSION="9.2.1547-r0"
 # renovate: datasource=repology depName=alpine_3_25/zlib versioning=loose
 ENV ZLIB_VERSION="1.4-r0"
 # renovate: datasource=repology depName=alpine_3_25/zsh versioning=loose
